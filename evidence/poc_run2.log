@@ -1,0 +1,5 @@
+[+] fileaccess login ok (session material not displayed)
+[*] control request latency: 6.3s, 6.3s (baseline 6.3s)
+[*] injected request: HTTP 200, latency 14.4s, status=ok
+[VULNERABLE] the cookie payload after the session uid was executed by a shell on the device (request delayed by 8.1s)
+exit code: 0
